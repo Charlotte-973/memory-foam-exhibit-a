@@ -1,3 +1,11 @@
+"""Memory Foam, Exhibit A: the pillow's midnight text to the judge.
+
+The joke is a courtroom one: memory foam literally remembers, so the
+pillow can testify about the 'five more minutes' promise made at 10,
+and the phone still scrolling on its face is the physical evidence.
+Running this module writes that one line to entry.txt for the judge.
+"""
+
 import os
 
 # Revised after duelling candidates: tightened the timestamp joke so the
